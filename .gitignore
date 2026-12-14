@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.obj
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+!CMakeLists.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.bak
+*.orig
